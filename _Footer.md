@@ -20,13 +20,13 @@ The Factory Method pattern is used to select the correct parser at runtime.
 
 Classes:
 
-QuestionParserFactory
+* QuestionParserFactory
 
-CsvParser
+* CsvParser
 
-JsonParser
+* JsonParser
 
-XmlParser
+* XmlParser
 
 How it works:
 The factory inspects the file extension and returns the appropriate parser instance.
@@ -35,9 +35,6 @@ Justification:
 
 Extensible (e.g., add ExcelParser without modifying client code)
 
-Clean separation of concerns
-
-Follows OCP (Open/Closed Principle)
 
 2. Strategy Pattern
 3. Observer Pattern
