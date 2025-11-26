@@ -1,6 +1,6 @@
-## Design Patterns Used
+#  Design Patterns Used
 
-### Factory Method Pattern - File Parsing
+## Factory Method Pattern - File Parsing
 
 Used to load game data from CSV, JSON, and XML formats. 
 
@@ -15,7 +15,7 @@ Used to load game data from CSV, JSON, and XML formats.
 * Promotes loose coupling between the game engine and data format implementations.
 * Remove large if/switch blocks and keeps parsing logic encapsulated
 
-### Observer Method Pattern - Event Logging
+## Observer Method Pattern - Event Logging
 
 Used to capture and react to gameplay events using a subject/observer structure.
 
@@ -32,7 +32,7 @@ Used to capture and react to gameplay events using a subject/observer structure.
 
 * Clean separation between gameplay and game data.
 
-### Strategy Method Pattern - Report Generation
+## Strategy Method Pattern - Report Generation
 
 Used to generate different types of game summary reports using interchangeable strategies.
 
