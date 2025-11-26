@@ -1,7 +1,7 @@
 Welcome to the Jeopardy-Project wiki!
 ## Group Members
 
-Tyreece
+Tyreece Hamilton - 816030494 - StarDrake95
 
 Eamon Cornilliac
 
