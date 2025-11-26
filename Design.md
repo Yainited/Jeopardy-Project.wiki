@@ -13,10 +13,10 @@ Justification:
 
 Used to capture and react to gameplay events using a subject/observer structure.
 
-Subject(EventManager)- stores a list of observers(GameObservers) and notifies all observers with a game event occurs
+**Subject (EventManager)** - stores a list of observers(GameObservers) and notifies all observers with a game event occurs
 
-Observer Interface(GameObserver)- interface the defines the update method
+**Observer Interface (GameObserver)** - interface the defines the update method
 
-Concrete Observer(GameLogger) - receives game events and store them and generates a full event log at end of the game
+**Concrete Observer (GameLogger)** - receives game events and store them and generates a full event log at end of the game
 
 ### Strategy Method Pattern - 
