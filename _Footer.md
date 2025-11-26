@@ -1,7 +1,10 @@
 # Multi-Player Jeopardy Game
 ## Group Members
+
 Tyreece
+
 Eamon Cornilliac
+
 Israel De La Mothe – 816037345 — izDeLaMo
 
 This project is a Java‑based Multi‑Player Jeopardy Game developed he game supports 1–4 players, loads quiz data from CSV/JSON/XML files, manages turn‑based gameplay, generates summary reports, and produces a full Process Mining event log capturing every interaction.
