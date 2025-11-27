@@ -15,4 +15,6 @@ The system emphasizes Object-Oriented Design, SOLID principles, design patterns,
 
 ## Demo Video
 
+[Group Demo](https://youtu.be/ElbNAOzUjTU)
+
 ## Reflection Video 
